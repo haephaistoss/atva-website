@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 50" fill="none" aria-label="Cégdoktor Logó">
+  <defs>
+    <linearGradient id="fullGoldSheen" x1="6" y1="6" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2D185"/>
+      <stop offset="45%" stop-color="#D9A441"/>
+      <stop offset="100%" stop-color="#B27B22"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Brand Mark Icon (50x50 box, 42x42 badge) -->
+  <g transform="translate(4, 4)">
+    <rect width="42" height="42" rx="10.5" fill="#10262A"/>
+    <path d="M 31.1 10.9 A 14.3 14.3 0 1 0 31.1 31.1 L 27.4 27.4 A 9 9 0 1 1 27.4 14.6 Z" fill="url(#fullGoldSheen)"/>
+    <path d="M 19.1 15.2 h 3.8 v 3.9 h 3.9 v 3.8 h -3.9 v 3.9 h -3.8 v -3.9 h -3.9 v -3.8 h 3.9 Z" fill="url(#fullGoldSheen)"/>
+  </g>
+
+  <!-- Typography: Cégdoktor -->
+  <text x="58" y="27" font-family="'Fraunces', Georgia, serif" font-size="22" font-weight="600" letter-spacing="-0.015em" fill="#10262A">Cégdoktor</text>
+  <!-- Subtitle: Tanácsadás · Pályázatírás -->
+  <text x="59" y="41" font-family="'Instrument Sans', -apple-system, BlinkMacSystemFont, sans-serif" font-size="7.5" font-weight="600" letter-spacing="0.2em" fill="#4A5B5D">TANÁCSADÁS · PÁLYÁZATÍRÁS</text>
+</svg>

@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <style>
   
   /* ── Clean Ampersand Override ──
@@ -577,12 +578,15 @@
     transition: fill 0.3s ease;
   }
 
+  .brand-mark .emblem-c,
   .brand-mark .emblem-arc {
-    stroke: var(--accent-gold);
+    fill: var(--accent-gold);
+    transition: fill 0.3s ease;
   }
 
   .brand-mark .emblem-cross {
-    stroke: var(--bg);
+    fill: var(--accent-gold);
+    transition: fill 0.3s ease;
   }
 
   .brand-text {
@@ -2861,8 +2865,8 @@
       <a href="#" class="brand-logo" aria-label="Cégdoktor">
         <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
           <rect width="40" height="40" rx="10"></rect>
-          <path class="emblem-arc" d="M29 13.7A11 11 0 1 0 29 26.3" stroke-width="3" fill="none" stroke-linecap="round"></path>
-          <path class="emblem-cross" d="M20 16.5v7M16.5 20h7" stroke-width="2.6" fill="none" stroke-linecap="round"></path>
+          <path class="emblem-c" d="M 29.6 10.4 A 13.6 13.6 0 1 0 29.6 29.6 L 26.1 26.1 A 8.6 8.6 0 1 1 26.1 13.9 Z"></path>
+          <path class="emblem-cross" d="M 18.2 14.5 h 3.6 v 3.7 h 3.7 v 3.6 h -3.7 v 3.7 h -3.6 v -3.7 h -3.7 v -3.6 h 3.7 Z"></path>
         </svg>
         <span class="brand-text">
           <span class="brand-title">Cégdoktor</span>
@@ -3707,8 +3711,8 @@
       <div class="brand-logo" style="color:var(--footer-fg);">
         <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" style="width:40px; height:40px;">
           <rect width="40" height="40" rx="10" fill="var(--accent-gold)"></rect>
-          <path d="M29 13.7A11 11 0 1 0 29 26.3" stroke="var(--footer-bg)" stroke-width="3" fill="none" stroke-linecap="round"></path>
-          <path d="M20 16.5v7M16.5 20h7" stroke="var(--footer-bg)" stroke-width="2.6" fill="none" stroke-linecap="round"></path>
+          <path d="M 29.6 10.4 A 13.6 13.6 0 1 0 29.6 29.6 L 26.1 26.1 A 8.6 8.6 0 1 1 26.1 13.9 Z" fill="var(--footer-bg)"></path>
+          <path d="M 18.2 14.5 h 3.6 v 3.7 h 3.7 v 3.6 h -3.7 v 3.7 h -3.6 v -3.7 h -3.7 v -3.6 h 3.7 Z" fill="var(--footer-bg)"></path>
         </svg>
         <span class="brand-text">
           <span class="brand-title" style="color:var(--footer-fg); font-size:1.5rem;">Cégdoktor</span>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" aria-label="Cégdoktor Logó">
+  <defs>
+    <linearGradient id="cegdoktorGoldSheen" x1="6" y1="6" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2D185"/>
+      <stop offset="45%" stop-color="#D9A441"/>
+      <stop offset="100%" stop-color="#B27B22"/>
+    </linearGradient>
+  </defs>
+  <!-- Squircle Base -->
+  <rect width="40" height="40" rx="10" fill="#10262A"/>
+  <!-- Geometric "C" Arc with Radial Angled Cuts -->
+  <path d="M 29.6 10.4 A 13.6 13.6 0 1 0 29.6 29.6 L 26.1 26.1 A 8.6 8.6 0 1 1 26.1 13.9 Z" fill="url(#cegdoktorGoldSheen)"/>
+  <!-- Centered Swiss Medical Cross -->
+  <path d="M 18.2 14.5 h 3.6 v 3.7 h 3.7 v 3.6 h -3.7 v 3.7 h -3.6 v -3.7 h -3.7 v -3.6 h 3.7 Z" fill="url(#cegdoktorGoldSheen)"/>
+</svg>
